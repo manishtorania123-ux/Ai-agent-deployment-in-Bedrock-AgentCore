@@ -52,4 +52,4 @@ Then submit a PR so I can include it in the repo! See (Guide 3 in the Guides fol
 
 ### ABOVE ALL ELSE -
 
-Be sure to have fun with the course! I have great stuff in store for you. There will definitely be some gnarly moments, but when you solve the issues, they will be very satisfying. And if not - [contact me](https://www.linkedin.com/in/eddonner/).
+Be sure to have fun with the course! I have great stuff in store for you. There will definitely be some gnarly moments, but when you solve the issues, they will be very satisfying. And if not - [contact me](https://www.linkedin.com/in/eddonner/)."# Agent-deployment-in-Bedrock-agentcore" 
